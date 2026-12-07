@@ -1,7 +1,8 @@
-# JOSS submission packet (draft, not yet eligible)
+# JOSS submission record and remediation notes
 
-This is a set of truthful draft answers for the JOSS web form. Do not submit
-before the editorial eligibility conditions in `joss_readiness.md` are met.
+These are the repository's earlier draft answers, retained for provenance.
+The maintainer reports that submission has occurred; its identifier and editorial
+status remain unverified here. See `joss_readiness.md` for the unresolved gates.
 
 - **Software title:** Bradiant: Auditing anyon fusion and braiding data
 - **Software repository:** https://github.com/qntmspark/Bradiant
@@ -29,9 +30,9 @@ before the editorial eligibility conditions in `joss_readiness.md` are met.
 - **Author and affiliation:** Rihaan Shah, independent researcher, United States (confirmed by author).
 - **AI use:** JOSS requires disclosure; the draft paper includes a truthful
   statement and notes that human validation has not yet been confirmed.
-- **Previous submissions:** none claimed.
+- **Submission:** reported by maintainer; JOSS issue/identifier and editorial status not yet recorded.
 
-## Before submission
+## Remaining evidence and remediation
 
 1. Maintain an actual, public, iterative development history for more than six
    months, with descriptive commits, issues, releases and reviews. Do not
@@ -46,8 +47,7 @@ before the editorial eligibility conditions in `joss_readiness.md` are met.
    all bibliography details, and human responsibility statement.
 6. Create an archived software release/DOI (e.g. Zenodo) when the maintained
    repository and release are stable; update paper and `CITATION.cff`.
-7. Check the official JOSS typesetting workflow and proof at https://github.com/qntmspark/Bradiant/actions/runs/44982374465 before filling the
-   form at https://joss.theoj.org/papers/new.
+7. Rebuild the current manuscript and link the actual editorial tracking issue when available.
 
 JOSS sources checked 2026-11-21:
 https://joss.readthedocs.io/en/latest/submitting.html

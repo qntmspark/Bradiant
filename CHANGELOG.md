@@ -1,3 +1,9 @@
+## Unreleased (2026-12-07)
+
+- Add a downstream finite-depth Fibonacci braid compilation case study with analytic cross-checks and machine-readable output.
+- Test clean wheel installation outside the checkout and upload numerical reports from CI.
+- Run the manuscript build for each pushed revision and reconcile historical QA and submission records without asserting publication eligibility.
+
 ## 0.3.1 (2026-11-21)
 
 - Confirmed author metadata: Rihaan Shah, independent researcher, United States.

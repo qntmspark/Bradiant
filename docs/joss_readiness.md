@@ -1,8 +1,8 @@
 # JOSS preparation checklist
 
-**Current stage: open-source candidate with completed local QA, not eligible for
-immediate JOSS submission.** This file does not claim the paper was submitted,
-peer-reviewed or accepted.
+**Current stage:** the maintainer reports submission to JOSS; no editorial
+status or acceptance is independently confirmed here. Technical remediation
+continues. The public development-history and demonstrated-use gates remain open.
 
 The JOSS rules reviewed on 2026-11-21 require a public repository with more
 than six months of *active, distributed development*, evidence of genuine
@@ -24,14 +24,14 @@ A newly uploaded code dump does not meet the public-history requirement.
 - [x] Gauge-independent dimensions and double-braiding invariants, analytic checks.
 - [x] Reproducible local timing protocol and full source distribution.
 - [ ] Independent scientific cross-validation and external feedback.
-- [ ] Stable public upstream repository with full issue tracker and reviewable PRs.
+- [x] Public upstream repository with an accessible issue tracker and contribution process; independent participation remains unrecorded.
 - [ ] >6 months of active public development with releases distributed in time.
 - [ ] Recorded research use in a preprint, research workflow, or external project.
 - [x] Manuscript author identity and independent-researcher affiliation confirmed.
 - [ ] Human author verifies contribution statements,
       mathematical and programming choices, software claims, licensing and AI disclosure.
 - [ ] Permanent archived software release (e.g., Zenodo) with real DOI; JOSS draft DOI is an automated placeholder, not a DOI.
-- [ ] JOSS form submitted and editorial pre-review issue opened.
+- [ ] Link the actual JOSS submission/pre-review issue and verify editorial status (submission reported by maintainer).
 
 ## Sustainable development plan
 
@@ -54,3 +54,14 @@ assistance and deliberately **does not pretend the human sign-off has happened**
 
 Sources: https://joss.readthedocs.io/en/latest/submitting.html
 and https://joss.readthedocs.io/en/latest/paper.html
+
+## December 2026 follow-up
+
+The previously validated main commit is `24abacc0803b704ef877696abb53df03c98702a1`.
+[Tests and package build](https://github.com/qntmspark/Bradiant/actions/runs/44983286975)
+and [official manuscript build](https://github.com/qntmspark/Bradiant/actions/runs/44983286962)
+passed on that exact commit. New revisions require their own CI evidence.
+The first substantive source commit is dated 2026-11-22 UTC; the August
+initial commit added only a one-line README. No earlier substantive public
+history or external reviewer is asserted. The downstream compilation example
+in `research/` is not represented as externally adopted research.

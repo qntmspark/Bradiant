@@ -1,4 +1,4 @@
-# Bradiant v0.3.1: verification and release note
+# Bradiant v0.3.1: historical verification record
 
 **Scope:** Local numerical/scientific software validation and distribution checks. No hardware measurements or mathematical proof are claimed.
 
@@ -28,4 +28,7 @@ bradiant --model ising invariants
 
 ## Submission blockers
 
-See `docs/joss_readiness.md` and `docs/submission_packet.md`. Current JOSS rules require active public development spanning more than six months, demonstrated research use, human validation and an accurate AI-use statement. No real JOSS DOI or submission is claimed.
+See `docs/joss_readiness.md` and `docs/submission_packet.md`. Current JOSS rules require active public development spanning more than six months, demonstrated research use, human validation and an accurate AI-use statement. No real JOSS DOI is recorded. The maintainer reports submission; editorial status is unverified.
+
+The 68-test count above is historical, not a fresh execution on every revision.
+The validated November main commit is [24abacc](https://github.com/qntmspark/Bradiant/commit/24abacc0803b704ef877696abb53df03c98702a1); its [test/build run](https://github.com/qntmspark/Bradiant/actions/runs/44983286975) and [manuscript run](https://github.com/qntmspark/Bradiant/actions/runs/44983286962) passed. For later changes consult the exact-commit Actions results.

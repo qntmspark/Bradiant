@@ -1,9 +1,8 @@
 {
   "author_human_signoff": "not yet recorded",
   "bibliography": "paper.bib",
-  "ci_verification": "GitHub Actions: Python 3.10-3.13 test/build passed run 44982520305; official JOSS draft build passed run 44982374465",
-  "github_release_commit": "b8f2d7c4fcbaaafe9028d9ab49a7bbef8e1ac50a",
-  "joss_submission": "not submitted",
+  "ci_verification": "Historical verified main commit: tests/build run 44983286975; JOSS PDF run 44983286962. Later revisions need their own workflow evidence.",
+  "joss_submission": "reported submitted by maintainer; editorial identifier/status not independently verified",
   "logo_integrity": "original user-supplied PNG preserved byte for byte",
   "logo_sha256": "1d14d1cfda143d649611c84d1542cbaad680963ed773cc0e9e8aa685a79fd870",
   "logo_size_bytes": 1356281,
@@ -13,7 +12,7 @@
   "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
   "project": "Bradiant",
   "python": "3.13.5",
-  "release": "0.3.1",
+  "release": "0.3.1 (development version; no GitHub release or archive DOI verified)",
   "remaining_joss_gates": [
     "greater than six months of substantive public development",
     "demonstrated research use",
@@ -24,5 +23,6 @@
   "test_command": "PYTHONPATH=src python -m pytest -q",
   "tests_failed": 0,
   "tests_passed": 68,
-  "verification_type": "local numerical and package tests; not hardware experiments or formal proofs"
+  "verification_type": "local numerical and package tests; not hardware experiments or formal proofs",
+  "historical_validated_commit": "24abacc0803b704ef877696abb53df03c98702a1"
 }

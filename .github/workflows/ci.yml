@@ -24,3 +24,23 @@ jobs:
         run: python -m build
       - name: CLI smoke test
         run: bradiant audit
+      - name: Clean wheel installation and smoke test
+        shell: bash
+        run: |
+          python -m venv "$RUNNER_TEMP/bradiant-wheel"
+          "$RUNNER_TEMP/bradiant-wheel/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/bradiant-wheel/bin/python" -I -c "from importlib.metadata import version; import bradiant; assert version('bradiant') == bradiant.__version__"
+          "$RUNNER_TEMP/bradiant-wheel/bin/bradiant" audit
+      - name: Generate reference and downstream study reports
+        run: |
+          python examples/reproduce.py > reproduced.json
+          python research/compile_fibonacci.py > compilation.json
+      - name: Upload exact-commit numerical reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: numerical-reports-python-${{ matrix.python-version }}
+          path: |
+            reproduced.json
+            compilation.json
+          if-no-files-found: error

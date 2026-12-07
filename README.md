@@ -163,9 +163,8 @@ coverage, and no systematic performance comparison has yet been made.
 
 ## Open development and publication status
 
-Version **0.3.1** is a research-software development release. The included
-[`paper.md`](paper.md) is a **JOSS preparation draft**, not a submitted or
-accepted JOSS article. The current JOSS editorial gate requires more than six
+Version **0.3.1** is a research-software development version. The included
+[`paper.md`](paper.md) is the repository manuscript source. The maintainer reports having submitted it to JOSS; editorial status and acceptance are not confirmed here. The current JOSS editorial gate requires more than six
 months of public, active, iterative development, demonstrated research use,
 and documented open-source practices. See [`docs/joss_readiness.md`](docs/joss_readiness.md).
 
@@ -173,3 +172,12 @@ The package is MIT licensed. Contributions and independently reproduced results
 are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Project support is via GitHub
 issues. Please cite the software via the repository URL until a permanent archive
 DOI exists. The package is not claimed to be deployed on PyPI or accepted by a journal.
+
+## Applied braid search
+
+The [finite-depth compilation example](research/README.md) uses Bradiant's
+Fibonacci generators in a downstream search for one-qubit gates, compares the
+search against explicit analytic generators, and reports the trace-overlap error
+by braid length. Run `python research/compile_fibonacci.py` after installation.
+This is a computational case study, not a claim of external adoption or a new
+optimal compilation algorithm. CI runs the study and publishes its JSON output.

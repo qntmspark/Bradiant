@@ -5,3 +5,5 @@ recursive-include tests *.py
 
 recursive-include assets *.png *.md
 recursive-include qa *.md *.json
+
+recursive-include research *.py *.md
